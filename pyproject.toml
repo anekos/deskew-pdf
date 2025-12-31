@@ -1,0 +1,19 @@
+[project]
+name = "deskew-pdf"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.0.0",
+    "opencv-python-headless>=4.9.0.80",
+    "pypdf2>=3.0.1",
+    "pymupdf>=1.24.5",
+    "click>=8.3.1",
+]
+
+[dependency-groups]
+dev = [
+    "mypy>=1.19.1",
+    "ruff>=0.14.10",
+]
